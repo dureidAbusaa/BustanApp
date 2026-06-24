@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بُستان</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">البستان</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home -->
+    <string name="home_title">بُستانك</string>
+    <string name="home_subtitle">ازرع تركيزك، وانمِ مهامك</string>
+    <string name="stat_sessions">جلسات اليوم</string>
+    <string name="stat_minutes">دقائق تركيز</string>
+    <string name="stat_plants">نبتات</string>
+    <string name="garden_card_title">حديقتي</string>
+    <string name="garden_card_subtitle">كل جلسة تركيز مكتملة تُنبت نبتة جديدة.</string>
+    <string name="start_focus">ابدأ التركيز</string>
+    <string name="summary_card_title">ملخّص اليوم</string>
+    <string name="summary_card_subtitle">احصل على تقرير مفصّل لإنجازك اليوم كإشعار نصّي طويل.</string>
+    <string name="send_summary">إرسال ملخّص اليوم</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">مهام المذاكرة</string>
+    <string name="tasks_subtitle">ابدأ جلسة تركيز لأي مهمة</string>
+    <string name="task_start">ابدأ</string>
+    <string name="task_reminder">تذكير</string>
+    <string name="task_1_title">مراجعة الفصل الثالث — أحياء</string>
+    <string name="task_2_title">حل تمارين الرياضيات</string>
+    <string name="task_3_title">قراءة بحث الإنجليزي</string>
+    <string name="task_4_title">تلخيص محاضرة التاريخ</string>
+    <string name="task_one_session">مدة مقترحة: جلسة واحدة</string>
+    <string name="task_two_sessions">مدة مقترحة: جلستان</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">التوكن وقنوات الإشعارات</string>
+    <string name="token_card_title">توكن FCM للجهاز</string>
+    <string name="token_card_subtitle">يُسجَّل عند فتح التطبيق ليستقبل إشعارات الـ Push من السيرفر.</string>
+    <string name="token_placeholder">cZ9_bostan_fake_token_FCM_a82kLpQ7XyW</string>
+    <string name="copy_token">نسخ التوكن</string>
+    <string name="token_note">انسخ هذا التوكن واستخدمه في Firebase Console لإرسال إشعار تجريبي.</string>
+    <string name="channels_card_title">قنوات الإشعارات</string>
+    <string name="channels_card_subtitle">تنظّم الإشعارات حسب أهميتها (مطلوبة في أندرويد الحديث).</string>
+    <string name="importance_high">أهمية عالية</string>
+    <string name="importance_default">أهمية عادية</string>
+    <string name="importance_low">أهمية منخفضة</string>
+    <string name="push_card_title">تجربة إشعار Push</string>
+    <string name="push_card_badge">من السيرفر</string>
+    <string name="push_card_subtitle">يحاكي رسالة تصل عبر FCM من جهاز صديق.</string>
+    <string name="simulate_challenge">محاكاة تحدّي من صديق</string>
+
+    <!-- Timer -->
+    <string name="timer_label">وقت التركيز</string>
+    <string name="timer_hint">ابقَ في الشاشة حتى تنمو نبتتك</string>
+    <string name="timer_grown">نمت نبتة جديدة في بُستانك</string>
+    <string name="timer_end">إنهاء الجلسة</string>
+    <string name="timer_back">العودة إلى البستان</string>
+    <string name="timer_done">تم!</string>
+
+    <!-- Notification channels (ids must stay stable) -->
+    <string name="channel_reminders_id" translatable="false">study_reminders</string>
+    <string name="channel_reminders_name">تذكيرات المذاكرة</string>
+    <string name="channel_reminders_desc">تنبيهات بدء ونهاية جلسات التركيز.</string>
+    <string name="channel_achievements_id" translatable="false">achievements</string>
+    <string name="channel_achievements_name">الإنجازات والنمو</string>
+    <string name="channel_achievements_desc">إشعارات نمو النبتات والإنجازات.</string>
+    <string name="channel_friends_id" translatable="false">friend_challenges</string>
+    <string name="channel_friends_name">تحدّيات الأصدقاء</string>
+    <string name="channel_friends_desc">دعوات وتحدّيات من الأصدقاء عبر FCM.</string>
+
+    <!-- Notification content -->
+    <string name="notif_session_done_title">أحسنت! اكتملت الجلسة</string>
+    <string name="notif_session_done_text">نمت نبتة جديدة في بُستانك.</string>
+    <string name="notif_progress_title">جلسة تركيز جارية</string>
+    <string name="notif_progress_text">ابقَ مركّزًا حتى تنمو نبتتك.</string>
+    <string name="notif_summary_title">ملخّص يومك في بُستان</string>
+    <string name="notif_summary_body">ركّزت %1$d دقيقة في %2$d جلسات وأنبتّ %3$d نبتات اليوم. واصل التقدّم للحفاظ على سلسلتك.</string>
+    <string name="notif_reminder_title">حان وقت المذاكرة</string>
+    <string name="notif_challenge_title">تحدٍّ من صديق</string>
+    <string name="notif_challenge_text">تحدّاك أحمد بجلسة مذاكرة الآن — هل تقبل؟</string>
+    <string name="notif_push_default">لديك إشعار جديد من بُستان.</string>
+
+    <!-- Notification actions -->
+    <string name="action_start_session">ابدأ جلسة تركيز</string>
+    <string name="action_snooze">أجّل 10 دقائق</string>
+    <string name="action_accept_challenge">قبول التحدي</string>
+
+    <!-- Toasts -->
+    <string name="toast_token_copied">تم نسخ التوكن بنجاح</string>
+    <string name="toast_snoozed">تم التأجيل 10 دقائق</string>
+    <string name="toast_session_ended">تم إنهاء الجلسة</string>
+
+    <!-- Add task -->
+    <string name="add_task">إضافة مهمة جديدة</string>
+    <string name="add_task_title">مهمة جديدة</string>
+    <string name="task_name_hint">اسم المهمة</string>
+    <string name="minutes_hint">دقائق</string>
+    <string name="seconds_hint">ثوانٍ</string>
+    <string name="task_duration_label">المدة: %1$s</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="task_added">تمت إضافة المهمة</string>
+    <string name="invalid_task">أدخل اسم المهمة والمدة</string>
+
+    <!-- Delete task -->
+    <string name="delete">حذف</string>
+    <string name="delete_task_title">حذف المهمة</string>
+    <string name="delete_task_message">هل تريد حذف «%1$s»؟</string>
+    <string name="task_deleted">تم حذف المهمة</string>
+
+    <!-- Reset -->
+    <string name="reset">إعادة التعيين</string>
+    <string name="reset_card_title">إعادة التعيين</string>
+    <string name="reset_card_subtitle">حذف كل المهام والبيانات والعودة للحالة الأولى.</string>
+    <string name="reset_title">إعادة تعيين التطبيق؟</string>
+    <string name="reset_message">سيتم حذف جميع المهام والتقدّم المحفوظ نهائيًا.</string>
+    <string name="reset_done">تمت إعادة التعيين</string>
+
+    <!-- Timer completion channel + notification -->
+    <string name="channel_taskdue_id" translatable="false">task_due</string>
+    <string name="channel_taskdue_name">تنبيه انتهاء المؤقّت</string>
+    <string name="channel_taskdue_desc">تنبيه صوتي عند انتهاء مؤقّت المهمة.</string>
+    <string name="notif_taskdue_title">انتهت المهمة</string>
+    <string name="notif_taskdue_with_name">اكتملت المهمة: %1$s</string>
+    <string name="notif_taskdue_text">انتهى مؤقّت إحدى مهامك.</string>
+
+    <!-- Ongoing timer (foreground service) -->
+    <string name="channel_timer_id" translatable="false">timer_channel</string>
+    <string name="channel_timer_name">مؤقّت الجلسة</string>
+    <string name="channel_timer_desc">إشعار دائم يعرض الوقت المتبقّي أثناء عمل المؤقّت.</string>
+    <string name="notif_timer_title">وقت التركيز — %1$s</string>
+    <string name="notif_timer_focus">جلسة تركيز</string>
+</resources>
